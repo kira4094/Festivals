@@ -1,7 +1,7 @@
 {
   "name": "festivals",
   "version": "0.2.0+20261230.1309",
-  "description": "编写节日全屏展示与配套入口的中文提示词，并可根据本次大图或其实际内容描述按需制作三张对位的桌面入口线稿。",
+  "description": "编写节日全屏展示与配套入口的中文提示词，并可根据本次大图或其实际内容描述按需制作一张完整的桌面入口线稿。",
   "skills": "./skills/",
   "interface": {
     "displayName": "Festivals",
